@@ -1,0 +1,14 @@
+# Versions pinned to a set tested together on Windows / Python 3.11 (Dec 2026).
+# Note: src/app.py and src/face_id.py import onnxruntime before pandas/streamlit on purpose;
+# loading pyarrow first makes onnxruntime crash Python on Windows.
+insightface==2.1
+onnxruntime==1.32.0      # CPU. For an NVIDIA GPU use onnxruntime-gpu instead (needs CUDA + cuDNN)
+opencv-python-headless==4.11.0.86
+numpy==1.26.4            # insightface does not support NumPy 2
+pyarrow==17.0.0          # newer pyarrow needs NumPy 2
+pandas==3.0.6
+scipy==1.17.1
+pillow==13.0.0
+tqdm==4.70.1
+matplotlib==3.11.2
+streamlit==1.68.0

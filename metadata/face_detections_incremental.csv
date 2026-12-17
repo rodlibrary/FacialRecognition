@@ -1,0 +1,3 @@
+face_id,image_id,relative_path,category,x_min,y_min,x_max,y_max,confidence,review_status,athlete_id
+c07d664a1d5b2fb1_face001,c07d664a1d5b2fb1,prenationals/CCpre-nationals076.JPG,prenationals,2218,742,2599,1123,0.4402,pending,
+d58edb3e2dd24c71_face001,d58edb3e2dd24c71,prenationals/CCpre-nationals081.JPG,prenationals,2081,1025,2484,1428,0.4309,pending,

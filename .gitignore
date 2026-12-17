@@ -1,0 +1,16 @@
+# Program environment: large and only works on the computer that created it.
+# The launcher rebuilds it automatically on each computer.
+.venv/
+
+# Created while the app runs
+logs/
+results/batches/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating-system and Office temporary files
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

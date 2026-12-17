@@ -1,0 +1,11 @@
+image_id,image_path,n_faces,n_recognized,n_unknown,people,athlete_ids,similarities,labeled_image_path
+CCpre-nationals075,data/new_photos/CCpre-nationals075.JPG,1,1,0,Roberto Moreno,roberto_moreno,0.598,results/predictions/CCpre-nationals075_labeled.jpg
+CCpre-nationals076,data/new_photos/CCpre-nationals076.JPG,1,1,0,Roberto Moreno,roberto_moreno,0.640,results/predictions/CCpre-nationals076_labeled.jpg
+CCpre-nationals077,data/new_photos/CCpre-nationals077.JPG,9,1,8,Tibor Veigh,tibor_veigh,0.678,results/predictions/CCpre-nationals077_labeled.jpg
+CCpre-nationals078,data/new_photos/CCpre-nationals078.JPG,5,1,4,Tibor Veigh,tibor_veigh,0.655,results/predictions/CCpre-nationals078_labeled.jpg
+CCpre-nationals079,data/new_photos/CCpre-nationals079.JPG,4,1,3,Tibor Veigh,tibor_veigh,0.661,results/predictions/CCpre-nationals079_labeled.jpg
+CCpre-nationals080,data/new_photos/CCpre-nationals080.JPG,2,1,1,Tibor Veigh,tibor_veigh,0.630,results/predictions/CCpre-nationals080_labeled.jpg
+CCpre-nationals081,data/new_photos/CCpre-nationals081.JPG,1,1,0,Tibor Veigh,tibor_veigh,0.637,results/predictions/CCpre-nationals081_labeled.jpg
+CCpre-nationals082,data/new_photos/CCpre-nationals082.JPG,2,1,1,Josh Crain,josh_crain,0.552,results/predictions/CCpre-nationals082_labeled.jpg
+CCpre-nationals083,data/new_photos/CCpre-nationals083.JPG,1,1,0,Josh Crain,josh_crain,0.548,results/predictions/CCpre-nationals083_labeled.jpg
+CCpre-nationals084,data/new_photos/CCpre-nationals084.JPG,6,1,5,Tad Stolley,tad_stolley,0.719,results/predictions/CCpre-nationals084_labeled.jpg

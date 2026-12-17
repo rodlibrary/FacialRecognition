@@ -1,0 +1,17 @@
+# Settings for the app (read automatically when it is started from the project folder).
+
+[server]
+address = "localhost"        # only this computer can open the app (athlete photos stay private)
+headless = true              # the launcher opens the browser itself
+fileWatcherType = "none"     # don't reload while photos are being written
+maxUploadSize = 1000         # MB, so large batches of photos can be uploaded at once
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"      # hide developer menus such as "Deploy"
+
+[theme]
+base = "light"
+primaryColor = "#1F5C99"

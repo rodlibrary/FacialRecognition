@@ -1,0 +1,13 @@
+# Keep the right line endings for each kind of script on every computer.
+* text=auto
+*.bat text eol=crlf
+*.sh  text eol=lf
+
+# Data files: never change their bytes.
+*.npy  binary
+*.jpg  binary
+*.JPG  binary
+*.jpeg binary
+*.png  binary
+*.ico  binary
+*.xlsx binary
