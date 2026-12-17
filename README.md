@@ -1,5 +1,7 @@
 # CrossCountry AI: athlete face recognition (Cross Country 2003)
 
+Rod Library prototype facial recognition model.
+
 Recognizes athletes in Cross Country 2003 photos using a pretrained face-recognition AI model (InsightFace / ArcFace).
 We don't train or fine-tune the model: each athlete is added by giving one or more reference photos (the *gallery*),
 and every face found in a photo is compared against them. Everything runs locally; no photo leaves the computer.
@@ -88,4 +90,7 @@ Add `--det-size 640 --no-rotate` for faster CPU runs on upright photos.
   `app.py` and `face_id.py` therefore import `onnxruntime` first. Keep it that way in new scripts/notebooks.
 - Match threshold: cosine similarity 0.40 by default; each athlete is assigned at most once per photo.
 - Result CSVs store paths relative to the project folder, so they work on any computer.
+
+## License
+The code is licensed under the GNU General Public License v3.0; see [LICENSE](LICENSE).
 
