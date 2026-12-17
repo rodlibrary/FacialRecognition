@@ -1,14 +1,11 @@
 # CrossCountry AI: athlete face recognition (Cross Country 2003)
 
-Recognizes athletes in Cross Country 2003 photos using InsightFace (ArcFace) face embeddings.
-No model training is involved: each athlete is known through one or more reference photos (the *gallery*),
-and every face found in a photo is matched against it. Everything runs locally; no photo leaves the computer.
-
-> **Private data.** This repository contains athletes' names, photos and facial data (biometric data).
-> Keep the repository **private** and share it only with people who are allowed to have this data.
+Recognizes athletes in Cross Country 2003 photos using a pretrained face-recognition AI model (InsightFace / ArcFace).
+We don't train or fine-tune the model: each athlete is added by giving one or more reference photos (the *gallery*),
+and every face found in a photo is compared against them. Everything runs locally; no photo leaves the computer.
 
 ## Getting started (team members)
-1. On this GitHub page, click **Code → Download ZIP** and unzip it (e.g. into *Documents*).
+1. On this GitHub page, click **Code → Download ZIP** and unzip it.
 2. Follow [HOW_TO_USE.md](HOW_TO_USE.md): double-click **`Start Athlete App`** (`Start Athlete App.pyw`).
    The first start installs everything automatically (about 10 minutes, needs internet).
 
@@ -18,23 +15,15 @@ needed), and internet access to **pypi.org** and **github.com** for the first st
 Each download is an independent copy: athletes added or photos processed on one computer do not appear on
 other computers until the maintainer uploads them here.
 
-## Updating the repository (maintainer)
-Use **GitHub Desktop** (desktop.github.com), not drag-and-drop on the website (the website accepts at most
-100 files at a time, and the project has several hundred).
-1. *File → Clone repository*, choose this repository and a local folder (first time only).
-2. Copy your changed files into that folder. `.gitignore` already leaves out `.venv/`, `logs/` and other
-   files that must not be uploaded.
-3. Write a short summary (e.g. "Add 5 athletes"), click **Commit to main**, then **Push origin**.
-
 ## How starting works
 `Start Athlete App.pyw` is a small window program that uses only the Python standard library, so it runs with any
 installed Python. It:
-1. creates `.venv` with Python 3.11/3.12 and installs `requirements.txt` when needed. It runs `py install 3.11`
+1. Creates `.venv` with Python 3.11/3.12 and installs `requirements.txt` when needed. It runs `py install 3.11`
    by itself if only another Python version is installed. It reinstalls when `requirements.txt` changes, and
    recreates `.venv` if it was copied from another computer;
-2. starts Streamlit in the background on a free port (localhost only, settings in `.streamlit/config.toml`)
+2. Starts Streamlit in the background on a free port (localhost only, settings in `.streamlit/config.toml`)
    and opens the browser;
-3. stops the app when its window is closed. It can also put a Desktop shortcut in place.
+3. Stops the app when its window is closed. It can also put a Desktop shortcut in place.
 
 A `.pyw` file is used instead of a `.bat` because Windows Smart App Control blocks downloaded `.bat` files.
 The Desktop shortcut is created on the user's own computer, so Windows does not block it.
@@ -100,7 +89,3 @@ Add `--det-size 640 --no-rotate` for faster CPU runs on upright photos.
 - Match threshold: cosine similarity 0.40 by default; each athlete is assigned at most once per photo.
 - Result CSVs store paths relative to the project folder, so they work on any computer.
 
-## Data governance
-The gallery contains biometric data of real athletes. Keep the repository private, use photos only with
-the athletes' agreement, and have a human check names before publishing any labeled result.
-Treat names read from name cards as candidates for human verification, not identity claims.
