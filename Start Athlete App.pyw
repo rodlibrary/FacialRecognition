@@ -1,9 +1,8 @@
 """
 Start Athlete App - double-click this file to start the Athlete Face Recognition app.
 
-What it does, so nobody has to type commands:
-  1. The first time: installs Python 3.11 if needed, creates the .venv folder and installs the
-     packages from requirements.txt (a few minutes, needs internet).
+What it does:
+  1. The first time: installs Python 3.11 if needed, creates the .venv folder and installs the packages from requirements.txt (a few minutes, needs internet).
   2. Starts the app in the background and opens it in the web browser.
   3. Shows a small window. Closing that window stops the app.
 
